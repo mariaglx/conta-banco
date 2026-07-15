@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Banco Conta</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+</head>
+
+<body>
+	<div class="container">
+		<div class="row d-flex justify-content-center align-items-center min-vh-100">
+			<div class="col-12 col-md-8 col-lg-6 col-xl-5">
+				<div class="card text-center m-4">
+					<div class="card-body">
+						<h3 class="card-title fw-bold text-center">Crie sua Conta</h3>
+						<form action="importaConta.php" method="post">
+
+							<div class="mb-3 text-start">
+								<label for="nome" class="form-label">Nome do Titular</label>
+								<input type="text" name="nome" class="form-control" id="nome" required>
+							</div>
+
+							<div class="dropdown-center text-start">
+								<label for="tipo_conta" class="form-label">Tipo da Conta</label> <br>
+								<select name="tipo_conta" class="form-control" id="tipo_conta" required>
+									<option value="" selected disabled>Selecione o tipo de conta</option>
+									<option value="corrente">Corrente</option>
+									<option value="poupanca">Poupança</option>
+									<option value="investimento">Investimento</option>
+									<option value="universitaria">Universitária</option>
+								</select>
+							</div>
+							<div class="d-grid mb-3">
+								<button type="submit" class="btn btn-primary mt-3">Criar</button>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+
+</html>
