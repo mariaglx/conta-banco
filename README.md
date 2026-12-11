@@ -2,6 +2,8 @@
 
 Simulador de conta bancária feito em PHP orientado a objetos. A pessoa cria uma conta escolhendo o tipo e depois faz depósitos e saques. Cada tipo de conta tem a sua taxa de saque.
 
+> Projeto desenvolvido em julho de 2026.
+
 | Criar conta | Menu de operações |
 | --- | --- |
 | ![Tela de criação de conta](docs/criar-conta.png) | ![Menu com depósito e saque](docs/menu.png) |
